@@ -1,0 +1,267 @@
+
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  color: #f5f5f5;
+  background: url('coffee-beans.jpg') no-repeat center center fixed;
+  background-size: cover;
+  background-color:rgb(224, 194, 170);
+}
+
+/* Navigation bar */
+/* Header container */
+.navbar {
+  background-color: rgb(110, 127, 78); /* Green background */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+/* Logo section */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo img {
+  height: 40px;
+  width: auto;
+}
+
+.logo span {
+  font-size: 1.8rem;
+  font-family: 'Georgia', serif;
+  color: #f1c47f; /* Yellow text */
+  font-weight: bold;
+}
+
+/* Navigation links */
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-family: 'Georgia', serif;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #d2a679; /* Coffee accent */
+}
+
+/* About section */
+.about {
+  max-width: 800px auto;
+  margin: rem auto;
+  background-image:url('beans.jpg');
+  padding: 3rem;
+  border-radius: 1px;
+}
+
+.about h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #ffe6cc;
+}
+
+.about p {
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+/*kape ni jose */
+.jose {
+  background-color: #e0c2aa; 
+  padding: 3rem 2rem;
+}
+
+.jose-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  padding: 2rem;
+  border-radius: 10px;
+}
+
+.jose-text {
+  flex: 1;
+  text-align: left;
+  color: #ffffff;
+  font-family: 'Georgia', serif;
+}
+
+.jose-text h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.jose-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.jose-text h3 {
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.jose-image {
+  flex: 1;
+  text-align: right;
+}
+
+.jose-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+   box-shadow: 0 10px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* Section background */
+.contact {
+  background-color: #e0c2aa;
+  padding: 3rem 2rem;
+}
+
+/* Flex container */
+.contact-container {
+  display: flex;
+  gap: 2rem;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  padding: 2rem;
+  flex-wrap: wrap;
+}
+
+/* Map styling */
+.contact-map {
+  flex: 1;
+}
+
+.contact-map {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.contact-map iframe,
+.contact-map img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+
+/* Contact info styling */
+.contact-info {
+  flex: 1;
+  font-family: 'Georgia', serif;
+  color: #3e3e3e;
+  text-align: center;
+}
+
+.contact-info h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #6e7f4e;
+}
+
+.contact-info p {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Icon styling */
+.icon {
+  width: 20px;
+  height: auto;
+}
+
+/*footer */
+
+.footer {
+  background-color: #6e7f4e; /* Green background */
+  color: #fff;
+  padding: 2rem;
+  font-family: 'Georgia', serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Vertical menu */
+.footer-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-menu li {
+  margin-bottom: 1rem;
+}
+
+.footer-menu a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footer-menu a:hover {
+  color: #d2a679; /* Coffee accent */
+}
+
+/* Contact info */
+.footer-contact {
+  flex: 1;
+  text-align: center;
+}
+
+.footer-contact p {
+  margin: 0.5rem 0;
+}
+
+/* Logo */
+.footer-logo img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: center;
+  }
+
+  .contact-info,
+  .contact-map {
+    text-align: center;
+  }
+
+  .contact-info p {
+    justify-content: center;
+  }
+
+  /*footer */
+  
+}

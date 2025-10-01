@@ -1,0 +1,251 @@
+/* General Styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Georgia', serif;
+  background-color: rgb(224, 194, 170);
+}
+
+.page-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Navbar */
+.navbar {
+  background-color: rgb(110, 127, 78);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  width: 100%;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo img {
+  height: 40px;
+  width: auto;
+}
+
+.logo span {
+  font-size: 1.8rem;
+  color: #f1c47f;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #d2a679;
+}
+
+/* Header Banner */
+.template-head {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  background-image: url('https://dermanis.gr/wp-content/uploads/2017/01/coffee-shop-banner.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.template-head::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.template-head h1,
+.template-head h3 {
+  position: relative;
+  color: white;
+  text-align: center;
+  z-index: 2;
+  padding: 1rem;
+}
+
+.template-head h1 {
+  font-size: 2rem;
+  margin-top: 3rem;
+}
+
+.template-head h3 {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 1.2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Container */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 20px 0;
+}
+
+/* Event Headings */
+.event1h {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+/* Event Images */
+.images {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+
+  width: 300px;
+  margin-bottom: 1rem;
+}
+
+.images img {
+  flex: 1 1 300px;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Text Blocks */
+.h2 {
+  font-size: 1rem;
+  max-width: 800px;
+  text-align: center;
+}
+
+.h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Menu */
+.menu {
+  font-family: "Julius Sans One", sans-serif;
+  text-align: center;
+}
+
+/* Footer */
+.footer {
+  background-color: #6e7f4e;
+  color: #fff;
+  padding: 2rem;
+  width: 100%;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-menu li {
+  margin-bottom: 1rem;
+}
+
+.footer-menu a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footer-menu a:hover {
+  color: #d2a679;
+}
+
+.footer-contact {
+  flex: 1;
+  text-align: center;
+}
+
+.footer-contact p {
+  margin: 0.5rem 0;
+}
+
+.footer-logo img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+    align-items: center;
+  }
+
+  .template-head {
+    height: 200px;
+  }
+
+  .template-head h1 {
+    font-size: 1.5rem;
+    padding-top: 4rem;
+  }
+
+  .template-head h3 {
+    font-size: 1rem;
+    margin-top: 0.5rem;
+  }
+
+  .images {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .h3 {
+    font-size: 1.2rem;
+  }
+}
